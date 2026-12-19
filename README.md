@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Saubhagya Singh 👋</h1>
-<h3 align="center">Jr. Data Scientist / AI Engineer @ Q3 Technologies · B.Tech IT, NIT Kurukshetra</h3>
+<h3 align="center"> Data Scientist / AI Engineer @ Q3 Technologies · B.Tech IT, NIT Kurukshetra</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saubhagya-singh-996526285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
